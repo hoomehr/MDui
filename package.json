@@ -1,0 +1,36 @@
+{
+  "name": "mdui-framework",
+  "version": "0.1.0",
+  "description": "Markdown UI framework for LLM-driven applications",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mdui": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts dev",
+    "start": "node dist/cli.js dev",
+    "test": "node --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "chokidar": "^4.0.3",
+    "commander": "^13.1.0",
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "marked": "^15.0.7",
+    "js-yaml": "^4.1.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,27 @@
+name: MDUI Example Site
+port: 3000
+
+theme:
+  primary: "#2563eb"
+  secondary: "#64748b"
+  success: "#10b981"
+  danger: "#ef4444"
+  warning: "#f59e0b"
+  background: "#ffffff"
+  surface: "#f8fafc"
+  text: "#0f172a"
+  text-light: "#64748b"
+  font: Inter, system-ui, sans-serif
+  radius: 8px
+
+# api:
+#   base: https://api.example.com
+
+# mcp:
+#   myapp:
+#     transport: stdio
+#     command: node mcp-server.js
+
+# auth:
+#   secret: env:JWT_SECRET
+#   login_redirect: /login
